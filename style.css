@@ -1,0 +1,152 @@
+/* Remove margens e preenchimentos padrão do navegador e facilita o cálculo de tamanhos */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* Estiliza o corpo inteiro da página com fonte limpa, fundo cinza claro e espaçamento */
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f4f6f9;
+  color: #222222;
+  padding: 32px 16px;
+}
+
+/* Centraliza o conteúdo principal da página e limita a largura máxima para leitura confortável */
+main {
+  max-width: 960px;
+  margin: 0 auto;
+}
+
+/* Estiliza o título principal da página */
+h1 {
+  text-align: center;
+  color: #1a365d;
+  margin-bottom: 8px;
+}
+
+/* Estiliza o subtítulo logo abaixo do título principal */
+.subtitulo {
+  text-align: center;
+  color: #555555;
+  margin-bottom: 24px;
+}
+
+/* Organiza o formulário de busca em linha, centralizado e com espaçamento entre os itens */
+#form-busca {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 20px;
+}
+
+/* Esconde visualmente o rótulo "Buscar livro:" mantendo-o acessível para leitores de tela */
+#form-busca label {
+  font-weight: bold;
+  color: #333333;
+}
+
+/* Estiliza a caixa de texto onde o aluno digita a pesquisa */
+#campo-busca {
+  width: 320px;
+  max-width: 100%;
+  padding: 10px 14px;
+  font-size: 16px;
+  border: 1px solid #cccccc;
+  border-radius: 6px;
+}
+
+/* Estiliza o botão de buscar com cor azul, texto branco e cursor de clique */
+#form-busca button {
+  padding: 10px 20px;
+  font-size: 16px;
+  font-weight: bold;
+  color: #ffffff;
+  background-color: #2563eb;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+/* Escurece levemente o botão quando o mouse passa por cima */
+#form-busca button:hover {
+  background-color: #1d4ed8;
+}
+
+/* Estiliza a mensagem de status (carregando, encontrado ou erro) */
+#status {
+  text-align: center;
+  font-weight: bold;
+  margin-bottom: 24px;
+  color: #374151;
+}
+
+/* Organiza a lista de resultados em uma grade responsiva de cartões */
+#resultados {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 20px;
+}
+
+/* Estiliza cada cartão de livro (<article>) com fundo branco, borda arredondada e sombra leve */
+#resultados article {
+  background-color: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.06);
+}
+
+/* Estiliza a imagem da capa do livro dentro do cartão */
+#resultados img {
+  width: 120px;
+  height: 170px;
+  object-fit: cover;
+  border-radius: 6px;
+  margin-bottom: 12px;
+  border: 1px solid #dddddd;
+}
+
+/* Estiliza o título de cada livro no cartão */
+#resultados h3 {
+  font-size: 18px;
+  color: #111827;
+  margin-bottom: 8px;
+}
+
+/* Estiliza os parágrafos de autor e ano dentro do cartão */
+#resultados p {
+  font-size: 14px;
+  color: #4b5563;
+  margin-bottom: 6px;
+}
+
+/* Transforma o link "Abrir detalhes / ler livro" em um botão discreto na base do cartão */
+#resultados a {
+  display: inline-block;
+  margin-top: 10px;
+  padding: 8px 14px;
+  background-color: #eff6ff;
+  color: #1d4ed8;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 6px;
+  border: 1px solid #bfdbfe;
+}
+
+/* Destaca o botão do livro quando o mouse passa por cima */
+#resultados a:hover {
+  background-color: #dbeafe;
+}
+
+/* Esconde a linha <hr> antiga do HTML para não poluir o visual dos cartões */
+#resultados hr {
+  display: none;
+}

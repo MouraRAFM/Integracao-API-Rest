@@ -1,0 +1,49 @@
+<!-- Avisa ao navegador que este arquivo usa HTML5 -->
+<!DOCTYPE html>
+<!-- Abre o documento HTML e define o idioma como Português do Brasil -->
+<html lang="pt-BR">
+<!-- Abre a área de configurações da página -->
+<head>
+  <!-- Garante suporte a acentos e caracteres especiais (como ç e ã) -->
+  <meta charset="UTF-8">
+  <!-- Permite que o layout se ajuste bem em celulares e telas menores -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- Define o título que aparece na aba do navegador -->
+  <title>Busca de Livros Didáticos</title>
+  <!-- Conecta o arquivo de estilos CSS para deixar a página bonita -->
+  <link rel="stylesheet" href="style.css">
+<!-- Fecha a área de configurações -->
+</head>
+<!-- Abre o corpo da página, onde fica o conteúdo visível -->
+<body>
+  <!-- Agrupa e centraliza todo o conteúdo principal da tela -->
+  <main>
+    <!-- Título principal da aplicação -->
+    <h1>Busca de Livros Didáticos</h1>
+    <!-- Texto curto explicando o objetivo da tela -->
+    <p class="subtitulo">Digite um tema, disciplina ou autor para pesquisar.</p>
+
+    <!-- Formulário que agrupa o campo de busca e o botão de envio -->
+    <form id="form-busca">
+      <!-- Rótulo acessível ligado ao campo de texto pelo atributo "for" -->
+      <label for="campo-busca">Buscar livro:</label>
+      <!-- Campo onde o aluno digita o termo da pesquisa -->
+      <input type="text" id="campo-busca" name="busca" placeholder="Ex.: matemática, física, história" required>
+      <!-- Botão que dispara a busca ao ser clicado -->
+      <button type="submit">Buscar</button>
+    <!-- Fecha o formulário -->
+    </form>
+
+    <!-- Área reservada para mensagens de status (ex.: carregando ou erro) -->
+    <p id="status" aria-live="polite"></p>
+    <!-- Contêiner onde os cartões dos livros vão aparecer -->
+    <section id="resultados"></section>
+  <!-- Fecha o contêiner principal -->
+  </main>
+
+  <!-- Carrega o arquivo JavaScript com a lógica de busca da API -->
+  <script src="app.js"></script>
+<!-- Fecha o corpo da página -->
+</body>
+<!-- Fecha o documento HTML -->
+</html>
