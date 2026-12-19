@@ -1,19 +1,17 @@
-# Integracao-API-Rest-Livros!-- Define o título principal da página do projeto no GitHub -->
-# Busca de Livros Didáticos
+## Integracao-API-Rest-Livros!
 
-<!-- Breve descrição explicando o objetivo da aplicação -->
 Aplicação web simples para pesquisa de livros didáticos por tema, disciplina ou autor, consumindo a API pública e gratuita da **Open Library**.
 
-<!-- Cria uma seção listando o que o sistema faz -->
+
 ## Funcionalidades
 
-<!-- Cada hífen cria um item de lista com marcadores -->
+
 - Busca de livros em tempo real por palavra-chave, disciplina ou autor.
 - Exibição de cartões organizados com imagem da capa, título, autor(es) e ano de publicação.
 - Link direto para abrir os detalhes ou ler o livro na plataforma Open Library.
 - Interface responsiva que se adapta a computadores e celulares.
 
-<!-- Cria uma seção mostrando as tecnologias usadas -->
+
 ## Tecnologias Utilizadas
 
 - **HTML5**: Estrutura semântica da página.
@@ -21,10 +19,10 @@ Aplicação web simples para pesquisa de livros didáticos por tema, disciplina 
 - **JavaScript (ES6+)**: Consumo da API REST com `fetch` e manipulação dinâmica do DOM.
 - **Open Library API**: Fonte aberta de dados bibliográficos e imagens de capas.
 
-<!-- Cria uma seção explicando a organização dos arquivos na pasta -->
+
 ## Estrutura do Projeto
 
-<!-- Bloco de texto pré-formatado para desenhar a árvore de arquivos -->
+
 ```text
 ├── index.html   # Página principal com o formulário de busca
 ├── style.css    # Estilos visuais e cartões dos livros
@@ -33,7 +31,7 @@ Aplicação web simples para pesquisa de livros didáticos por tema, disciplina 
 └── README.md    # Documentação do projeto
 ```
 
-<!-- Cria uma seção ensinando como qualquer pessoa pode rodar o projeto -->
+
 ## Como Executar
 
 1. Clone este repositório ou baixe os arquivos para o seu computador.
