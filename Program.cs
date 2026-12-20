@@ -155,5 +155,13 @@ app.MapGet("/api/livros", async (string? termo, IHttpClientFactory httpClientFac
     }
 });
 
-// Inicia o servidor web ASP.NET Core e passa a escutar requisições
+// Lê a porta fornecida pela hospedagem (Render) ou usa a porta padrão localmente
+var porta = Environment.GetEnvironmentVariable("PORT");
+if (!string.IsNullOrWhiteSpace(porta))
+{
+    // Escuta em todas as interfaces de rede na porta definida pelo Render
+    app.Urls.Add($"http://0.0.0:{porta}");
+}
+
+// Inicia o servidor ASP.NET Core
 app.Run();
