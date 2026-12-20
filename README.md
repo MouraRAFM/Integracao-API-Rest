@@ -1,40 +1,54 @@
-## Integracao-API-Rest-Livros!
+Integracao-API-Rest-CSharp
 
-Aplicação web simples para pesquisa de livros didáticos por tema, disciplina ou autor, consumindo a API pública e gratuita da **Open Library**.
+Aplicação web Full-Stack para pesquisa de livros didáticos por tema, disciplina ou autor. O projeto utiliza um backend em ASP.NET Core (C#) que consome a API pública da Open Library, padroniza os dados e serve uma interface responsiva em HTML5, CSS3 e JavaScript.
 
+Arquitetura e Funcionamento
 
-## Funcionalidades
+1. Frontend (wwwroot/): O usuário digita um termo de busca no formulário e o JavaScript envia uma requisição GET para /api/livros?termo=....
+2. Backend (Program.cs e Models/LivroDto.cs): A Minimal API em C# recebe a requisição, consulta o endpoint /search.json da Open Library via HttpClient, extrai e trata os campos principais (título, autores, ano, capa e link) e devolve uma lista padronizada em JSON.
+3. Renderização: O frontend recebe o JSON limpo do servidor C# e monta dinamicamente os cartões de cada livro na tela.
 
+Funcionalidades
 
-- Busca de livros em tempo real por palavra-chave, disciplina ou autor.
-- Exibição de cartões organizados com imagem da capa, título, autor(es) e ano de publicação.
-- Link direto para abrir os detalhes ou ler o livro na plataforma Open Library.
-- Interface responsiva que se adapta a computadores e celulares.
+• API REST intermediária em C#: Tratamento de dados externos com DTO (LivroDto), codificação segura de URLs com UriBuilder e tratamento de exceções.
+• Busca em tempo real: Pesquisa por palavra-chave, disciplina ou autor.
+• Cartões informativos: Exibição organizada com imagem da capa, título, autor(es), ano de primeira publicação e link direto para a página do livro.
+• Interface responsiva: Layout em grade adaptável para computadores e dispositivos móveis.
 
+Tecnologias Utilizadas
 
-## Tecnologias Utilizadas
+• C# / .NET (ASP.NET Core Minimal APIs): Backend, consumo de API externa com HttpClient, manipulação de JSON com System.Text.Json e hospedagem de arquivos estáticos.
+• HTML5: Estrutura semântica da página.
+• CSS3: Estilização e layout responsivo em grade (CSS Grid).
+• JavaScript (ES6+): Comunicação com a API local via fetch e manipulação do DOM.
+• Open Library API: Fonte aberta de dados bibliográficos e imagens de capas.
 
-- **HTML5**: Estrutura semântica da página.
-- **CSS3**: Estilização e layout responsivo em grade (CSS Grid).
-- **JavaScript (ES6+)**: Consumo da API REST com `fetch` e manipulação dinâmica do DOM.
-- **Open Library API**: Fonte aberta de dados bibliográficos e imagens de capas.
+Estrutura do Projeto
 
+Mostrar código
+Baixar SVG do diagrama
 
-## Estrutura do Projeto
+Pré-requisitos
 
+• .NET SDK (versão 8.0 ou superior) instalado na máquina.
+• Visual Studio Code (opcional, recomendado para edição e terminal integrado).
 
-```text
-├── index.html   # Página principal com o formulário de busca
-├── style.css    # Estilos visuais e cartões dos livros
-├── app.js       # Lógica de consulta à API Open Library
-├── .gitignore   # Arquivos ignorados pelo Git
-└── README.md    # Documentação do projeto
-```
+Como Executar
 
+1. Clone este repositório ou baixe os arquivos para o seu computador:bash
+git clone https://github.com/MouraRAFM/Integracao-API-Rest-CSharp.git
+Use o código com cuidado.
+2. Acesse a pasta do projeto no terminal:bash
+cd Integracao-API-Rest-CSharp
+Use o código com cuidado.
+3. Inicie o servidor ASP.NET Core:bash
+dotnet run
+Use o código com cuidado.
+4. Abra no navegador o endereço local exibido no terminal (por exemplo, http://localhost:5123).
+5. Digite um tema (ex.: saúde, matemática, eletrônica, história) e clique em Buscar.
 
-## Como Executar
+Endpoint Disponível
 
-1. Clone este repositório ou baixe os arquivos para o seu computador.
-2. Abra a pasta do projeto no **VS Code**.
-3. Clique com o botão direito no arquivo `index.html` e selecione **Open with Live Server**.
-4. Digite um tema (ex.: *matemática*, *eletrônica*, *história*) e clique em **Buscar**.
+• GET /api/livros?termo={palavra-chave}
+	• Parâmetro obrigatório: termo (texto da pesquisa).
+	• Resposta (200 OK): Array JSON contendo objetos com titulo, autores, anoPublicacao, capaUrl e linkLivro.

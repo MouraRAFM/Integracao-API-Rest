@@ -1,3 +1,9 @@
+# Ignora pastas de compilação e arquivos temporários gerados pelo C# / .NET
+bin/
+obj/
+*.user
+*.suo
+
 # Ignora arquivos ocultos de visualização de pastas gerados pelo macOS
 .DS_Store
 
@@ -14,9 +20,6 @@ Thumbs.db
 # Ignora arquivos que guardam chaves secretas de API, tokens e senhas locais
 .env
 .env.local
-
-# Ignora a pasta de pacotes e bibliotecas caso você use Node.js no futuro
-node_modules/
 
 # Ignora arquivos de log de erros gerados automaticamente pelo sistema ou terminal
 *.log
